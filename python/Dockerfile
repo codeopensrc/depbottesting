@@ -1,4 +1,4 @@
-FROM python:3.14.8-alpine
+FROM python:3.15.1-alpine
 RUN apk update && \
     apk upgrade && \
     apk add curl bash
